@@ -2,12 +2,21 @@
 
 # Support
 
-| Name | Price | Quantity | Description | Datasheet | Illustration |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Speaker Stand Ø35mm](https://www.thomann.de/fr/millenium_bls_2700.htm) | 88€ | 2| | | <img src="https://www.thomann.de/pics/bdb/168997/13734176_800.jpg" alt="Lighting stand" height="150px"> |
-| [Truss Adapter Ø35mm](https://www.thomann.de/fr/adam_hall_tra_36_truss_adapter_35mm.htm) | 27€ | 2 | | | <img src="https://www.thomann.de/pics/bdb/358813/13038099_800.jpg" alt="Lighting stand" height="150px"> |
-| [Truss 2m](https://www.thomann.de/fr/globaltruss_traverse_4079_f33.htm) | 138€ | 1 | | [GlobalTruss F33](https://globaltruss.de/en/TRUSS/Truss-25-30-cm/F33/F33-200cm.html) | <img src="https://bkbraun.com/out/pictures/generated/product/1/315_315_75/F33200_0.jpg" alt="Truss" height="150px"> |
-| [Half Coupler Spacer Female](https://www.thomann.de/fr/global_truss_5034_1b_half_coupler_spacer.htm) | 20€ | 4 | | [GlobalTruss](https://globaltruss.de/en/COUPLER/Coupler/Coupler/Half-Coupler-Spacer-Female-48-51-50-500kg.html) | <img src="https://www.thomann.de/pics/bdb/333561/11322837_800.jpg" alt="Lighting stand" height="150px"> |
-| [Base Plate](https://www.thomann.de/lu/global_truss_f34base_b_plate_black.htm) | 55€ | 1 | | [GlobalTruss F34](https://globaltruss.de/en/TRUSS/Truss-25-30-cm/F34P/F34-base-plate.html) |<img src="https://images-na.ssl-images-amazon.com/images/I/31A2Gdh-y6L._AC_SX425_.jpg" alt="Base plate" height="150px"> |
+| Name | Price | Quantity | Datasheet | Illustration |
+| :---: | :---: | :---: | :---: | :---: |
+| [Speaker Stand (Ø35mm)](https://www.thomann.de/fr/millenium_bls_2700.htm) | 88€ | 2 | [Millenium BLS-2700](https://images.static-thomann.de/pics/atg/atgdata/document/manual/168997_c_168997_v2_en_online.pdf) | <img src="https://www.thomann.de/pics/bdb/168997/13734176_800.jpg" alt="Lighting stand" height="150px"> |
+| [Truss Adapter (Ø35mm)](https://www.thomann.de/fr/adam_hall_tra_36_truss_adapter_35mm.htm) | 27€ | 2 | [AdamHall TRA36](https://www.adamhall.com/shop/az-en/stage-equipment/accessories-for-truss/5736/tra-36) | <img src="https://www.thomann.de/pics/bdb/358813/13038099_800.jpg" alt="Lighting stand" height="150px"> |
+| [Truss (2m)](https://www.thomann.de/fr/globaltruss_traverse_4079_f33.htm) | 138€ | 1 |[GlobalTruss F33](https://globaltruss.de/en/TRUSS/Truss-25-30-cm/F33/F33-200cm.html) | <img src="https://bkbraun.com/out/pictures/generated/product/1/315_315_75/F33200_0.jpg" alt="Truss" height="150px"> |
+| [Half Coupler Spacer Female](https://www.thomann.de/fr/global_truss_5034_1b_half_coupler_spacer.htm) | 20€ | 4 |[GlobalTruss](https://globaltruss.de/en/COUPLER/Coupler/Coupler/Half-Coupler-Spacer-Female-48-51-50-500kg.html) | <img src="https://www.thomann.de/pics/bdb/333561/11322837_800.jpg" alt="Lighting stand" height="150px"> |
+| [Base Plate](https://www.thomann.de/lu/global_truss_f34base_b_plate_black.htm) | 55€ | 1 |[GlobalTruss F34](https://globaltruss.de/en/TRUSS/Truss-25-30-cm/F34P/F34-base-plate.html) |<img src="https://images-na.ssl-images-amazon.com/images/I/31A2Gdh-y6L._AC_SX425_.jpg" alt="Base plate" height="150px"> |
 
+# Motion components
 
+| Name | Price | Quantity | Datasheet | Illustration |
+| :---: | :---: | :---: | :---: | :---: |
+| [Timing Belt (110T)](https://www.robotshop.com/eu/fr/courroie-synchrone-110-dents-actobotics.html) | 7€ | 1 | [ServoCity 3/8" Wide XL Belts](https://www.servocity.com/0-375-3-8-wide-timing-belts) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/t/i/timing_belt.jpg" alt="Timing belt" height="150px"> |
+| [Timing Hub Pulley](https://www.robotshop.com/eu/fr/poulie-synchrone-moyeu-60-dents.html) | 10€ | 1 | [ServoCity](https://www.servocity.com/timing-hub-pulley) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/6/1/615394_timing_hub_pulley_front_600px.jpg" alt="Timing hub" height="150px"> |
+| [Pinion Pulley (10T)](https://www.robotshop.com/eu/fr/poulie-synchrone-10-dents-moyeu-6mm.html) | 9€ | 1 | [ServoCity](https://www.servocity.com/10-tooth-pinion-pulleys) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/6/1/615376.jpg" alt="Timing hub" height="150px"> |
+| [Clamping Hub (1") - Heavy Duty](https://www.servocity.com/1-bore-clamping-hub-c)| 9€ | 4 | [ServoCity](https://www.servocity.com/1-bore-clamping-hub-c) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/5/4/545356_clamp_hub_c.jpg" alt="Clamping Hub" height="150px"> |
+| [Tube Aluminium Flanged (1")](https://www.servocity.com/1-bore-clamping-hub-c) | 5€ | 1 | [ServoCity](https://www.servocity.com/1-00-flanged-aluminum-tubing) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/o/n/one_inch_flanged_tubing_group_1500px.jpg" alt="Tube" height="150px"> |
+| [Clamping Mount (15mm) - Bottom Tapped](https://www.servocity.com/1-bore-clamping-hub-c) | 6€ | 2 | [ServoCity](https://www.servocity.com/15mm-bore-bottom-tapped-clamping-mount)| <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/5/8/585640-standing-1500px.jpg" alt="Tube" height="150px"> |
