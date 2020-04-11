@@ -14,9 +14,22 @@
 
 | Name | Price | Quantity | Datasheet | Illustration |
 | :---: | :---: | :---: | :---: | :---: |
+| [Pinion Pulley (10T)](https://www.robotshop.com/eu/fr/poulie-synchrone-10-dents-moyeu-6mm.html) | 9€ | 1 | [ServoCity](https://www.servocity.com/10-tooth-pinion-pulleys) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/6/1/615376.jpg" alt="Timing hub" height="150px"> |
 | [Timing Belt (110T)](https://www.robotshop.com/eu/fr/courroie-synchrone-110-dents-actobotics.html) | 7€ | 1 | [ServoCity 3/8" Wide XL Belts](https://www.servocity.com/0-375-3-8-wide-timing-belts) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/t/i/timing_belt.jpg" alt="Timing belt" height="150px"> |
 | [Timing Hub Pulley](https://www.robotshop.com/eu/fr/poulie-synchrone-moyeu-60-dents.html) | 10€ | 1 | [ServoCity](https://www.servocity.com/timing-hub-pulley) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/6/1/615394_timing_hub_pulley_front_600px.jpg" alt="Timing hub" height="150px"> |
-| [Pinion Pulley (10T)](https://www.robotshop.com/eu/fr/poulie-synchrone-10-dents-moyeu-6mm.html) | 9€ | 1 | [ServoCity](https://www.servocity.com/10-tooth-pinion-pulleys) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/6/1/615376.jpg" alt="Timing hub" height="150px"> |
 | [Clamping Hub (1") - Heavy Duty](https://www.servocity.com/1-bore-clamping-hub-c)| 9€ | 4 | [ServoCity](https://www.servocity.com/1-bore-clamping-hub-c) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/5/4/545356_clamp_hub_c.jpg" alt="Clamping Hub" height="150px"> |
+| Thrust Ball Bearing (1") | | 2 | | <img src="https://www.kugellager-express.de/media/image/product/6230/md/axial-deep-groove-ball-bearing-51106-30x47x11-mm.jpg" alt="Tube" height="150px"> |
 | [Tube Aluminium Flanged (1")](https://www.servocity.com/1-bore-clamping-hub-c) | 5€ | 1 | [ServoCity](https://www.servocity.com/1-00-flanged-aluminum-tubing) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/o/n/one_inch_flanged_tubing_group_1500px.jpg" alt="Tube" height="150px"> |
-| [Clamping Mount (15mm) - Bottom Tapped](https://www.servocity.com/1-bore-clamping-hub-c) | 6€ | 2 | [ServoCity](https://www.servocity.com/15mm-bore-bottom-tapped-clamping-mount)| <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/5/8/585640-standing-1500px.jpg" alt="Tube" height="150px"> |
+
+# Arm
+
+| Name | Price | Quantity | Datasheet | Illustration |
+| :---: | :---: | :---: | :---: | :---: |
+| [Clamping Mount (Ø15mm) - Bottom Tapped](https://www.servocity.com/1-bore-clamping-hub-c) | 6€ | 2 | [ServoCity](https://www.servocity.com/15mm-bore-bottom-tapped-clamping-mount)| <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/5/8/585640-standing-1500px.jpg" alt="Tube" height="150px"> |
+| Tube Aluminium (Ø15mm) - 1m | | 3 | |
+| Dual Rod Clamp (Ø15mm) | | 2 | | <img src="https://www.adorama.com/images/Large/sr1078.jpg" alt="Rod Clamp" height="150px"> |
+| Dual Rod Clamp (Ø15mm) | | 1 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51jJWVjGqlL._AC_SL1000_.jpg" alt="Rod Clamp" height="150px"> |
+| Tube Aluminium (Ø15mm) - 25cm | | 2 | |
+| Rod clamp (Ø15mm) with Rosette | | 6 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51A50lcAyLL._AC_SL1001_.jpg" alt="Rod Clamp" height="150px"> |
+| Rosette Plat Lock extension | | 1 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51%2Bt9-9jCtL._AC_SL1000_.jpg" alt="Rod Clamp" height="150px"> |
+| Rod Clamp rail | | 3 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51U%2BIQAXfpL._AC_SL1200_.jpg" alt="Rod Clamp" height="150px"> |
