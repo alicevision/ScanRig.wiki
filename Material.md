@@ -1,6 +1,8 @@
-*TODO*
+*TODO 3D model*
 
 # Support
+
+*TODO 3D model*
 
 | Name | Price | Quantity | Datasheet | Illustration |
 | :---: | :---: | :---: | :---: | :---: |
@@ -8,9 +10,13 @@
 | [Truss Adapter (Ø35mm)](https://www.thomann.de/fr/adam_hall_tra_36_truss_adapter_35mm.htm) | 27€ | 2 | [AdamHall TRA36](https://www.adamhall.com/shop/az-en/stage-equipment/accessories-for-truss/5736/tra-36) | <img src="https://www.thomann.de/pics/bdb/358813/13038099_800.jpg" alt="Lighting stand" height="150px"> |
 | [Truss (2m)](https://www.thomann.de/fr/globaltruss_traverse_4079_f33.htm) | 138€ | 1 |[GlobalTruss F33](https://globaltruss.de/en/TRUSS/Truss-25-30-cm/F33/F33-200cm.html) | <img src="https://bkbraun.com/out/pictures/generated/product/1/315_315_75/F33200_0.jpg" alt="Truss" height="150px"> |
 | [Half Coupler Spacer Female](https://www.thomann.de/fr/global_truss_5034_1b_half_coupler_spacer.htm) | 20€ | 4 |[GlobalTruss](https://globaltruss.de/en/COUPLER/Coupler/Coupler/Half-Coupler-Spacer-Female-48-51-50-500kg.html) | <img src="https://www.thomann.de/pics/bdb/333561/11322837_800.jpg" alt="Lighting stand" height="150px"> |
-| [Base Plate](https://www.thomann.de/lu/global_truss_f34base_b_plate_black.htm) | 55€ | 1 |[GlobalTruss F34](https://globaltruss.de/en/TRUSS/Truss-25-30-cm/F34P/F34-base-plate.html) |<img src="https://images-na.ssl-images-amazon.com/images/I/31A2Gdh-y6L._AC_SX425_.jpg" alt="Base plate" height="150px"> |
+| [Half Conical](https://www.thomann.de/fr/global_truss_5003_f_3244_kupplung.htm)| 6€ | 4 | [GlobalTruss](https://globaltruss.de/en/COUPLER/Spacer-Connectors/Connectors/half-conical-for-F31-F45-STEEL-M10.html) | <img src="https://globaltruss.de/out/pictures/master/product/1/5003ST_0.jpg" alt="Lighting stand" height="150px"> |
+| [Truss locator](https://www.thomann.de/fr/global_truss_165006_truss_locator_18_40cm.htm) | 24€ | 2 | [GlobalTruss](https://globaltruss.de/en/COUPLER/Adapter-Accessories/Accessories/Truss-locator-adjustable-18-40cm.html) | <img src="https://globaltruss.de/out/pictures/master/product/1/165006_0.jpg" alt="Lighting stand" height="150px"> |
+| Base Plate |  | 1 |  | <img src="https://s1.lmcdn.fr/multimedia/2a1500392041/26505582f389d/produits/planche-vieillie-marron-195x30mm-l-2-50m.jpg?$p=hi-w795" alt="Lighting stand" height="150px"> |
 
 # Motion components
+
+*TODO 3D model*
 
 | Name | Price | Quantity | Datasheet | Illustration |
 | :---: | :---: | :---: | :---: | :---: |
@@ -22,6 +28,8 @@
 | [Tube Aluminium Flanged (1")](https://www.servocity.com/1-bore-clamping-hub-c) | 5€ | 1 | [ServoCity](https://www.servocity.com/1-00-flanged-aluminum-tubing) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/o/n/one_inch_flanged_tubing_group_1500px.jpg" alt="Tube" height="150px"> |
 
 # Arm
+
+*TODO 3D model*
 
 | Name | Price | Quantity | Datasheet | Illustration |
 | :---: | :---: | :---: | :---: | :---: |
