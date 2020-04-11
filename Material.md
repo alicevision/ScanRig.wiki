@@ -1,3 +1,4 @@
+
 *TODO 3D model*
 
 # Support
@@ -34,10 +35,34 @@
 | Name | Price | Quantity | Datasheet | Illustration |
 | :---: | :---: | :---: | :---: | :---: |
 | [Clamping Mount (Ø15mm) - Bottom Tapped](https://www.servocity.com/1-bore-clamping-hub-c) | 6€ | 2 | [ServoCity](https://www.servocity.com/15mm-bore-bottom-tapped-clamping-mount)| <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/5/8/585640-standing-1500px.jpg" alt="Tube" height="150px"> |
-| Tube Aluminium (Ø15mm) - 1m | | 3 | |
+| Tube Aluminium (Ø15mm) - 1m | | 2 | | <img src="https://cdn.manomano.com/tube-rond-en-alu-anodise-argent-diametre-variable-long3m-duval-bilcocq-P-37-16726_1.jpg" alt="Rod Clamp" height="150px">
 | Dual Rod Clamp (Ø15mm) | | 2 | | <img src="https://www.adorama.com/images/Large/sr1078.jpg" alt="Rod Clamp" height="150px"> |
 | Dual Rod Clamp (Ø15mm) | | 1 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51jJWVjGqlL._AC_SL1000_.jpg" alt="Rod Clamp" height="150px"> |
-| Tube Aluminium (Ø15mm) - 25cm | | 2 | |
+| Tube Aluminium (Ø15mm) - 25cm | | 3 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51qaB7JAIeL._AC_SL1200_.jpg" alt="Rod" height="150px">
 | Rod clamp (Ø15mm) with Rosette | | 6 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51A50lcAyLL._AC_SL1001_.jpg" alt="Rod Clamp" height="150px"> |
-| Rosette Plat Lock extension | | 1 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51%2Bt9-9jCtL._AC_SL1000_.jpg" alt="Rod Clamp" height="150px"> |
+| Rosette Plat Lock extension | | 3 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51%2Bt9-9jCtL._AC_SL1000_.jpg" alt="Rod Clamp" height="150px"> |
 | Rod Clamp rail | | 3 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51U%2BIQAXfpL._AC_SL1200_.jpg" alt="Rod Clamp" height="150px"> |
+| PVC Glass | | 1 | | <img src="https://5.imimg.com/data5/JG/HX/MY-5611206/pvc-glass-clear-sheets-500x500.jpg" alt="Rod Clamp" height="150px"> |
+
+# Base Electronics
+
+*TODO 3D model*
+
+| Name | Price | Quantity | Datasheet | Illustration |
+| :---: | :---: | :---: | :---: | :---: |
+| [USB Camera](https://www.e-consystems.com/multi-frame-buffer-camera.asp) | 300€ | 3 | [ECon System - FSCAM_CU135](https://www.e-consystems.com/multi-frame-buffer-camera.asp) | <img src="https://www.e-consystems.com/images/FrameSafe/FSCAM_CU135/13mp_customlens_usb3_storagecamera_zoom.jpg" alt="Tube" height="150px"> |
+| [USB HUB](https://www.amazon.fr/dp/B06Y1WX3CK/ref=pe_3044141_185740131_TE_item) | 34€ | 1 |  | <img src="https://images-na.ssl-images-amazon.com/images/I/5151eemj5%2BL._AC_SL1001_.jpg" alt="Tube" height="150px"> |
+| [USB Extension cable (3m)](https://www.amazon.fr/AmazonBasics-Rallonge-C%C3%A2ble-m%C3%A2le-femelle/dp/B00NH12O5I/ref=sr_1_3?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91) | 9€ | 3 |  | <img src="https://images-na.ssl-images-amazon.com/images/I/71oCjpOqTSL._AC_SL1498_.jpg" alt="Tube" height="150px"> |
+| Stepper Motor |  | 1 |  | <img src="https://www.ato.com/content/images/thumbs/0002446_cnc-bipolar-nema-17-stepper-motor-21v-21a-2-phase-4-wires_550.jpeg" alt="Tube" height="150px"> |
+| Stepper Motor Power Supply |  | 1 |  | <img src="https://images-na.ssl-images-amazon.com/images/I/619fas9pDeL._AC_SL1140_.jpg" alt="Tube" height="150px"> |
+| Stepper Motor Driver Controller |  | 1 |  | <img src="https://images-na.ssl-images-amazon.com/images/I/71vjteBv71L._SL1500_.jpg" alt="Tube" height="150px"> |
+| [Arduino Uno](https://store.arduino.cc/arduino-uno-rev3) | 20€ | 1 | [Arduino](https://store.arduino.cc/arduino-uno-rev3) | <img src="https://store-cdn.arduino.cc/uni/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000066_featured_4.jpg" alt="Tube" height="150px"> |
+| Dupont Cables | | 1 | | <img src="https://images-na.ssl-images-amazon.com/images/I/71J5Z1gF-HL._AC_SL1001_.jpg" alt="Cables" height="150px"> |
+
+# Lighting Electronics
+
+*TODO 3D model*
+
+| Name | Price | Quantity | Datasheet | Illustration |
+| :---: | :---: | :---: | :---: | :---: |
+| |  | 3 |  | <img src="" alt="Tube" height="150px"> |
