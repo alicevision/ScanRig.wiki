@@ -1,23 +1,50 @@
 
-*TODO 3D model*
+> This document shows the full list of supplies needed to construct our Rig.
 
-# Support
+<p align="center">
+<img src="img/3d/full-rig.png" alt="Lighting stand" width="350px">
+</p>
 
-*TODO 3D model*
+# Table of Contents
+
+- [Stand](#stand)
+- [Base Plate](#base-plate)
+- [Motion Components](#motion-components)
+- [Arm](#arm)
+- [Engine Electronics](#engine-electronics)
+- [Lighting Electronics](#lighting-electronics)
+
+# Stand
+
+<p align="center">
+<img src="img/3d/truss.png" alt="Lighting stand" width="350px">
+</p>
 
 | Name | Price | Quantity | Datasheet | Illustration |
 | :---: | :---: | :---: | :---: | :---: |
 | [Speaker Stand (Ø35mm)](https://www.thomann.de/fr/millenium_bls_2700.htm) | 88€ | 2 | [Millenium BLS-2700](https://images.static-thomann.de/pics/atg/atgdata/document/manual/168997_c_168997_v2_en_online.pdf) | <img src="https://www.thomann.de/pics/bdb/168997/13734176_800.jpg" alt="Lighting stand" height="150px"> |
 | [Truss Adapter (Ø35mm)](https://www.thomann.de/fr/adam_hall_tra_36_truss_adapter_35mm.htm) | 27€ | 2 | [AdamHall TRA36](https://www.adamhall.com/shop/az-en/stage-equipment/accessories-for-truss/5736/tra-36) | <img src="https://www.thomann.de/pics/bdb/358813/13038099_800.jpg" alt="Lighting stand" height="150px"> |
 | [Truss (2m)](https://www.thomann.de/fr/globaltruss_traverse_4079_f33.htm) | 138€ | 1 |[GlobalTruss F33](https://globaltruss.de/en/TRUSS/Truss-25-30-cm/F33/F33-200cm.html) | <img src="https://bkbraun.com/out/pictures/generated/product/1/315_315_75/F33200_0.jpg" alt="Truss" height="150px"> |
+
+
+# Base plate
+
+<p align="center">
+<img src="img/3d/base-plate.png" alt="Base plate" width="350px">
+</p>
+
+| Name | Price | Quantity | Datasheet | Illustration |
+| :---: | :---: | :---: | :---: | :---: |
 | [Half Coupler Spacer Female](https://www.thomann.de/fr/global_truss_5034_1b_half_coupler_spacer.htm) | 20€ | 4 |[GlobalTruss](https://globaltruss.de/en/COUPLER/Coupler/Coupler/Half-Coupler-Spacer-Female-48-51-50-500kg.html) | <img src="https://www.thomann.de/pics/bdb/333561/11322837_800.jpg" alt="Lighting stand" height="150px"> |
 | [Half Conical](https://www.thomann.de/fr/global_truss_5003_f_3244_kupplung.htm)| 6€ | 4 | [GlobalTruss](https://globaltruss.de/en/COUPLER/Spacer-Connectors/Connectors/half-conical-for-F31-F45-STEEL-M10.html) | <img src="https://globaltruss.de/out/pictures/master/product/1/5003ST_0.jpg" alt="Lighting stand" height="150px"> |
 | [Truss locator](https://www.thomann.de/fr/global_truss_165006_truss_locator_18_40cm.htm) | 24€ | 2 | [GlobalTruss](https://globaltruss.de/en/COUPLER/Adapter-Accessories/Accessories/Truss-locator-adjustable-18-40cm.html) | <img src="https://globaltruss.de/out/pictures/master/product/1/165006_0.jpg" alt="Lighting stand" height="150px"> |
 | Base Plate |  | 1 |  | <img src="https://s1.lmcdn.fr/multimedia/2a1500392041/26505582f389d/produits/planche-vieillie-marron-195x30mm-l-2-50m.jpg?$p=hi-w795" alt="Lighting stand" height="150px"> |
 
-# Motion components
+# Central Tube
 
-*TODO 3D model*
+<p align="center">
+<img src="img/3d/central-tube.png" alt="Central tube" width="350px">
+</p>
 
 | Name | Price | Quantity | Datasheet | Illustration |
 | :---: | :---: | :---: | :---: | :---: |
@@ -27,14 +54,16 @@
 | [Clamping Hub (1") - Heavy Duty](https://www.servocity.com/1-bore-clamping-hub-c)| 9€ | 4 | [ServoCity](https://www.servocity.com/1-bore-clamping-hub-c) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/5/4/545356_clamp_hub_c.jpg" alt="Clamping Hub" height="150px"> |
 | Thrust Ball Bearing (1") | | 2 | | <img src="https://www.kugellager-express.de/media/image/product/6230/md/axial-deep-groove-ball-bearing-51106-30x47x11-mm.jpg" alt="Tube" height="150px"> |
 | [Tube Aluminium Flanged (1")](https://www.servocity.com/1-bore-clamping-hub-c) | 5€ | 1 | [ServoCity](https://www.servocity.com/1-00-flanged-aluminum-tubing) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/o/n/one_inch_flanged_tubing_group_1500px.jpg" alt="Tube" height="150px"> |
+| [Clamping Mount (Ø15mm) - Bottom Tapped](https://www.servocity.com/1-bore-clamping-hub-c) | 6€ | 2 | [ServoCity](https://www.servocity.com/15mm-bore-bottom-tapped-clamping-mount)| <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/5/8/585640-standing-1500px.jpg" alt="Tube" height="150px"> |
 
 # Arm
 
-*TODO 3D model*
+<p align="center">
+<img src="img/3d/arm-1.png" alt="Arm" width="350px">
+</p>
 
 | Name | Price | Quantity | Datasheet | Illustration |
 | :---: | :---: | :---: | :---: | :---: |
-| [Clamping Mount (Ø15mm) - Bottom Tapped](https://www.servocity.com/1-bore-clamping-hub-c) | 6€ | 2 | [ServoCity](https://www.servocity.com/15mm-bore-bottom-tapped-clamping-mount)| <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/5/8/585640-standing-1500px.jpg" alt="Tube" height="150px"> |
 | Tube Aluminium (Ø15mm) - 1m | | 2 | | <img src="https://cdn.manomano.com/tube-rond-en-alu-anodise-argent-diametre-variable-long3m-duval-bilcocq-P-37-16726_1.jpg" alt="Rod Clamp" height="150px">
 | Dual Rod Clamp (Ø15mm) | | 2 | | <img src="https://www.adorama.com/images/Large/sr1078.jpg" alt="Rod Clamp" height="150px"> |
 | Dual Rod Clamp (Ø15mm) | | 1 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51jJWVjGqlL._AC_SL1000_.jpg" alt="Rod Clamp" height="150px"> |
@@ -44,15 +73,26 @@
 | Rod Clamp rail | | 3 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51U%2BIQAXfpL._AC_SL1200_.jpg" alt="Rod Clamp" height="150px"> |
 | PVC Glass | | 1 | | <img src="https://5.imimg.com/data5/JG/HX/MY-5611206/pvc-glass-clear-sheets-500x500.jpg" alt="Rod Clamp" height="150px"> |
 
-# Base Electronics
+# Camera Electronics
 
-*TODO 3D model*
+<p align="center">
+<img src="img/3d/camera-1.png" alt="Arm" width="350px">
+</p>
 
 | Name | Price | Quantity | Datasheet | Illustration |
 | :---: | :---: | :---: | :---: | :---: |
 | [USB Camera](https://www.e-consystems.com/multi-frame-buffer-camera.asp) | 300€ | 3 | [ECon System - FSCAM_CU135](https://www.e-consystems.com/multi-frame-buffer-camera.asp) | <img src="https://www.e-consystems.com/images/FrameSafe/FSCAM_CU135/13mp_customlens_usb3_storagecamera_zoom.jpg" alt="Tube" height="150px"> |
 | [USB HUB](https://www.amazon.fr/dp/B06Y1WX3CK/ref=pe_3044141_185740131_TE_item) | 34€ | 1 |  | <img src="https://images-na.ssl-images-amazon.com/images/I/5151eemj5%2BL._AC_SL1001_.jpg" alt="Tube" height="150px"> |
 | [USB Extension cable (3m)](https://www.amazon.fr/AmazonBasics-Rallonge-C%C3%A2ble-m%C3%A2le-femelle/dp/B00NH12O5I/ref=sr_1_3?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91) | 9€ | 3 |  | <img src="https://images-na.ssl-images-amazon.com/images/I/71oCjpOqTSL._AC_SL1498_.jpg" alt="Tube" height="150px"> |
+
+# Engine Electronics
+
+<p align="center">
+<img src="img/3d/electronics-1.png" alt="Arm" width="350px">
+</p>
+
+| Name | Price | Quantity | Datasheet | Illustration |
+| :---: | :---: | :---: | :---: | :---: |
 | Stepper Motor |  | 1 |  | <img src="https://www.ato.com/content/images/thumbs/0002446_cnc-bipolar-nema-17-stepper-motor-21v-21a-2-phase-4-wires_550.jpeg" alt="Tube" height="150px"> |
 | Stepper Motor Power Supply |  | 1 |  | <img src="https://images-na.ssl-images-amazon.com/images/I/619fas9pDeL._AC_SL1140_.jpg" alt="Tube" height="150px"> |
 | Stepper Motor Driver Controller |  | 1 |  | <img src="https://images-na.ssl-images-amazon.com/images/I/71vjteBv71L._SL1500_.jpg" alt="Tube" height="150px"> |
@@ -61,7 +101,9 @@
 
 # Lighting Electronics
 
-*TODO 3D model*
+<p align="center">
+<img src="img/montage/light-1.jpg" alt="DIY Light" width="350px">
+</p>
 
 | Name | Price | Quantity | Datasheet | Illustration |
 | :---: | :---: | :---: | :---: | :---: |
