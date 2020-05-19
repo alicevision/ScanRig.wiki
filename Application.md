@@ -7,14 +7,18 @@
 - [Dependencies Installation](#dependencies-installation)
   - [Ubuntu](#ubuntu)
   - [Windows](#windows)
-- [Launching Application](#launching-application)
 - [How to use it](#how-to-use-it)
+  - [Launching Application](#launching-application)
   - [Global Overview](#global-overview)
   - [Camera Preview](#camera-preview)
   - [Camera Settings](#camera-settings)
   - [Engine configuration](#engine-configuration)
     - [Photometric Stereo](#photometric-stereo)
   - [Start Acquisition](#start-acquisition)
+- [Development and source code](#development-and-source-code)
+  - [File Structure](#file-structure)
+  - [Diagram](#diagram)
+  - [To Improve](#to-improve)
 
 ## Dependencies Installation
 
@@ -45,7 +49,9 @@ Now, you are ready for launching the application!
 
 **DISCLAIMER: At this time, our application does not work well on Windows.**
 
-## Launching Application
+## How to use it
+
+### Launching Application
 
 If you are using a virtual environment, **make sure to activate it** before doing the next command.
 
@@ -56,8 +62,6 @@ python3.6 src/main.py [--api]
 ```
 
 The option [--api] can take two different values: **usbcam** or **opencv**. By default, the value is **usbcam**. If you do not specify the API without having installed usbcam, you will get an error.
-
-## How to use it
 
 ### Global Overview
 
@@ -88,6 +92,8 @@ The last button of this window permits to add the camera to the acquisition devi
 
 Here, we can tweak each camera setting.
 
+**NOTE: We wrote the code exclusively for the cameras we use: FSCAM_CU135 by E-Con Systems. Because of the limitations we had using OpenCV, building procedurally the UI depending on the camera model used was not possible. All the settings are written by hand. Now, if we use exclusively USBCam, we could change this and make a more dynamic application.**
+
 ![](img/app/GP_Camera_Settings.png)
 
 The following settings concern exclusively the current opened camera:
@@ -108,7 +114,7 @@ The button *Choose destination folder* works the same way: it is common to every
 
 ### Engine configuration
 
-**DISCLAIMER: At this time, even if the UI is ready to configure the engine, none of these buttons are currently linked to the "backend" engine (due to Covid-19, we could not test it in real life). Normally, there is not so much to do to make it work.**
+**DISCLAIMER: At this time, even if the UI is ready to configure the engine, none of these buttons are currently linked to the "backend" engine (due to Covid-19, we could not test it in real life). Normally, there is not so much to do to make it work. The code is currently commented.**
 
 The first thing you will need to do is to start the engine.
 
@@ -124,7 +130,7 @@ You now have access to all the settings.
 
 #### Photometric Stereo
 
-**DISCLAIMER: At this time, even if the UI is ready to configure the photometric stereo, the "backend" is not ready at all (due to Covid-19, we could not test it in real life).**
+**DISCLAIMER: At this time, even if the UI is ready to configure the photometric stereo, the "backend" is not ready AT ALL (due to Covid-19, we could not test it in real life).**
 
 If you want to enable the Photometric Stereo option, you just need to check it out.
 
@@ -137,3 +143,68 @@ The *Photometric Stereo Angle* represents the number of degrees which separates 
 When you are ready (you added all the wanted cameras to the acquisition devices, the destination folder is good, etc), you can press the *Start* button and watch the magic happen.
 
 ![](img/app/06_Added_Device.png)
+
+## Development and source code
+
+### File Structure
+
+```bash
+├── acquisition.py # Class used for the capture process
+├── app.py # Class which provides everything
+├── backend.py # Class used mainly to manage threads
+├── capture_device_preview.py # Class used to deal with the preview in the UI
+├── __init__.py
+├── main.py # Used to start the program
+├── utils.py # Tools for QML
+|
+├── Arduino
+│   └── arduino.ino # Arduino code
+├── CameraPkg
+│   ├── capture_device_list.py # Class used to contain several cameras and control them all
+│   ├── dslr_camera.py # NOT USED
+│   ├── __init__.py
+│   ├── i_uvc_camera.py # Interface with methods for UVC Cameras
+│   ├── opencv_camera.py # Class which implements UVC Cameras methods for OpenCV API
+│   ├── saving.py # When OpenCV API is used, Class which allows to save frames in another thread
+│   └── streaming_api.py # Used to have information about the current Streaming API
+├── MoteurPkg
+│   ├── __init__.py
+│   ├── serial_management.py
+│   └── testDebugArduino.py
+├── UIPkg
+│   ├── App.qml # Describe the App UI in its globality
+│   ├── Components # Our components begin with a "C" to distinguish them from Qt Components
+│   │   ├── CButton.qml # Button with our style
+│   │   ├── CCameraPreview.qml # Camera Preview Window
+│   │   ├── CCameraSettings.qml # Camera Settings Window
+│   │   ├── CCenteredText.qml # Not really a component... Used to create easily centered texts
+│   │   ├── CEngineConfiguration.qml # Engine Configuration Window
+│   │   ├── CSlider.qml # Slider control
+│   │   └── no_device_selected.png # Image to display when there is no camera selected
+│   ├── image_provider.py # Class used to pass current frame from Python to QML
+│   ├── image_provider.pyc
+│   ├── __init__.py
+│   ├── __init__.pyc
+│   ├── palette.py # Used to describe the UI Style
+│   └── Views
+│       ├── MultiCamera.qml # NOT DEVELOPED YET
+│       └── Preview.qml # Defines the Preview Tab
+└──
+```
+
+### Diagram
+
+TODO
+
+### To Improve
+
+Here is a list of ideas we have to make this app more powerful:
+
+- Write code for the *MultiCamera* tab. The purpose is to display frames of each camera added inside the acquisition list.
+- Make a more procecural application.
+- Add a Dial Control to make the arm rotate by hand before launching the acquisition. We can also see the widget filling up during the acquisition.
+- Add a focus peaking. Using simple edge detection algorithms, it can be pretty easy.
+- Add the possibility to zoom in the preview.
+- Add loading/saving presets option to have already set settings.
+- Add more control on the saving process: choose extension, etc.
+- Access to specific controls like the denoiser setting in the case of the FSCAM_CU135 model.
