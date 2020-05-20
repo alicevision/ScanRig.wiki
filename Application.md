@@ -31,13 +31,13 @@ sudo apt update
 sudo apt install python3.6
 ```
 
-Then, you will need some python packages. You can install them globally or in a virtual environment (recommanded). If you are using a virtual environment, **make sure to activate it** before doing the next commands:
+Then, you will need some python packages. You can install them globally or in a virtual environment (recommended). If you are using a virtual environment, **make sure to activate it** before doing the next commands:
 
 ```bash
 pip install numpy opencv-python PySide2 serial
 ```
 
-If you want to use USBCAM API (highly recommanded), go inside the folder ScanRig/usbcam and type:
+If you want to use USBCAM API (highly recommended), go inside the folder ScanRig/usbcam and type:
 
 ```bash
 pip install .
@@ -201,7 +201,7 @@ TODO
 Here is a list of ideas we have to make this app more powerful:
 
 - Write code for the *MultiCamera* tab. The purpose is to display frames of each camera added inside the acquisition list.
-- Make a more procecural application.
+- Make a more procedural application.
 - Add a Dial Control to make the arm rotate by hand before launching the acquisition. We can also see the widget filling up during the acquisition.
 - Add a focus peaking. Using simple edge detection algorithms, it can be pretty easy.
 - Add the possibility to zoom in the preview.
