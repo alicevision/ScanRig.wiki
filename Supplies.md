@@ -1,8 +1,8 @@
 
-> This document shows the full list of supplies needed to construct our Rig.
+> 📝 This document shows the **full list of supplies** needed to construct our Rig. It is not set in stone and if you find better equipment, feel free to use it and open an issue to make this list evolve.
 
 <p align="center">
-<img src="img/3d/full-rig.png" alt="Lighting stand" width="350px">
+<img src="img/3d/full-rig.png" alt="Lighting stand" width="600px">
 </p>
 
 # Table of Contents
@@ -11,6 +11,8 @@
 - [Base Plate](#base-plate)
 - [Motion Components](#motion-components)
 - [Arm](#arm)
+    - [Components for small cameras](#components-for-small-cameras)
+    - [Components for hybrid cameras](#components-for-hybrid-cameras)
 - [Engine Electronics](#engine-electronics)
 - [Lighting Electronics](#lighting-electronics)
 
@@ -51,8 +53,9 @@
 | [Pinion Pulley (10T)](https://www.robotshop.com/eu/fr/poulie-synchrone-10-dents-moyeu-6mm.html) | 9€ | 1 | [ServoCity](https://www.servocity.com/10-tooth-pinion-pulleys) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/6/1/615376.jpg" alt="Timing hub" height="150px"> |
 | [Timing Belt (110T)](https://www.robotshop.com/eu/fr/courroie-synchrone-110-dents-actobotics.html) | 7€ | 1 | [ServoCity 3/8" Wide XL Belts](https://www.servocity.com/0-375-3-8-wide-timing-belts) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/t/i/timing_belt.jpg" alt="Timing belt" height="150px"> |
 | [Timing Hub Pulley](https://www.robotshop.com/eu/fr/poulie-synchrone-moyeu-60-dents.html) | 10€ | 1 | [ServoCity](https://www.servocity.com/timing-hub-pulley) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/6/1/615394_timing_hub_pulley_front_600px.jpg" alt="Timing hub" height="150px"> |
-| [Clamping Hub (1") - Heavy Duty](https://www.servocity.com/1-bore-clamping-hub-c)| 9€ | 4 | [ServoCity](https://www.servocity.com/1-bore-clamping-hub-c) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/5/4/545356_clamp_hub_c.jpg" alt="Clamping Hub" height="150px"> |
-| Thrust Ball Bearing (1") | | 2 | | <img src="https://www.kugellager-express.de/media/image/product/6230/md/axial-deep-groove-ball-bearing-51106-30x47x11-mm.jpg" alt="Tube" height="150px"> |
+| [Clamping Hub (1") - Heavy Duty](https://www.servocity.com/1-bore-clamping-hub-c)| 9€ | 3 | [ServoCity](https://www.servocity.com/1-bore-clamping-hub-c) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/5/4/545356_clamp_hub_c.jpg" alt="Clamping Hub" height="150px"> |
+| Thrust Ball Bearing (1") | | 1 | | <img src="https://www.kugellager-express.de/media/image/product/6230/md/axial-deep-groove-ball-bearing-51106-30x47x11-mm.jpg" alt="Tube" height="150px"> |
+| Pillow block (1") | | 1 | [BearingsOn](http://www.bearingson.com/category/4-bolt_flanges/cast_iron_4-bolt_flanges/ucf_series/1_4-bolt_flange_bearings_ucf_205-16.asp?page=1&SortType=0) | <img src="https://5.imimg.com/data5/BX/BR/BO/SELLER-6749673/invento-1pcs-ucf203-17mm-self-aligning-flange-pillow-block-ball-bearing-for-robotics-cnc-500x500.jpg" alt="Tube" height="150px"> |
 | [Tube Aluminium Flanged (1")](https://www.servocity.com/1-bore-clamping-hub-c) | 5€ | 1 | [ServoCity](https://www.servocity.com/1-00-flanged-aluminum-tubing) | <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/o/n/one_inch_flanged_tubing_group_1500px.jpg" alt="Tube" height="150px"> |
 | [Clamping Mount (Ø15mm) - Bottom Tapped](https://www.servocity.com/1-bore-clamping-hub-c) | 6€ | 2 | [ServoCity](https://www.servocity.com/15mm-bore-bottom-tapped-clamping-mount)| <img src="https://www.servocity.com/media/catalog/product/cache/1/image/438x280/602f0fa2c1f0d1ba5e241f914e856ff9/5/8/585640-standing-1500px.jpg" alt="Tube" height="150px"> |
 
@@ -67,11 +70,31 @@
 | Tube Aluminium (Ø15mm) - 1m | | 2 | | <img src="https://cdn.manomano.com/tube-rond-en-alu-anodise-argent-diametre-variable-long3m-duval-bilcocq-P-37-16726_1.jpg" alt="Rod Clamp" height="150px">
 | Dual Rod Clamp (Ø15mm) | | 2 | | <img src="https://www.adorama.com/images/Large/sr1078.jpg" alt="Rod Clamp" height="150px"> |
 | Dual Rod Clamp (Ø15mm) | | 1 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51jJWVjGqlL._AC_SL1000_.jpg" alt="Rod Clamp" height="150px"> |
-| Tube Aluminium (Ø15mm) - 25cm | | 3 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51qaB7JAIeL._AC_SL1200_.jpg" alt="Rod" height="150px">
+| Counterweight | | 1 | | |
+
+## Components for Small Cameras
+
+<p align="center">
+<img src="img/3d/camera-small.png" alt="small cameras" width="350px">
+</p>
+
+| Name | Price | Quantity | Datasheet | Illustration |
+| :---: | :---: | :---: | :---: | :---: |
+| Tube Aluminium (Ø15mm) - 25cm | | 3 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51qaB7JAIeL._AC_SL1200_.jpg" alt="Rod" height="150px"> |
 | Rod clamp (Ø15mm) with Rosette | | 6 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51A50lcAyLL._AC_SL1001_.jpg" alt="Rod Clamp" height="150px"> |
 | Rosette Plat Lock extension | | 3 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51%2Bt9-9jCtL._AC_SL1000_.jpg" alt="Rod Clamp" height="150px"> |
 | Rod Clamp rail | | 3 | | <img src="https://images-na.ssl-images-amazon.com/images/I/51U%2BIQAXfpL._AC_SL1200_.jpg" alt="Rod Clamp" height="150px"> |
 | PVC Glass | | 1 | | <img src="https://5.imimg.com/data5/JG/HX/MY-5611206/pvc-glass-clear-sheets-500x500.jpg" alt="Rod Clamp" height="150px"> |
+
+## Components for Hybrid Cameras
+
+TODO 3d model
+
+| Name | Price | Quantity | Datasheet | Illustration |
+| :---: | :---: | :---: | :---: | :---: |
+| Cheese Rod | 15.5€ | 3 | | <img src="https://images-na.ssl-images-amazon.com/images/I/61gRgvUllKL._AC_SL1500_.jpg" alt="Rod Clamp" height="150px"> |
+| Universal L Bracket | 20€ | 3 | | <img src="https://images-na.ssl-images-amazon.com/images/I/512c9vhi3IL._AC_SL1200_.jpg" alt="Rod Clamp" height="150px"> |
+| Rotatable ARRI Rosette Clamp | 30€ | 2 | | <img src="https://ae01.alicdn.com/kf/HTB1cxAbLVXXXXXWXpXXq6xXFXXXU/Lanparte-Rotatable-Arri-Rosette-Dual-Rod-Clamp-New-for-15mm-Rod-Tubes-DSLR-Camera-Rig.jpg_q50.jpg" alt="Rod Clamp" height="150px"> |
 
 # Camera Electronics
 
