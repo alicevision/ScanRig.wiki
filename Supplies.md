@@ -9,10 +9,12 @@
 
 - [Stand](#stand)
 - [Base Plate](#base-plate)
-- [Motion Components](#motion-components)
+- [Central tube](#central-tube)
 - [Arm](#arm)
     - [Components for small cameras](#components-for-small-cameras)
     - [Components for hybrid cameras](#components-for-hybrid-cameras)
+    - [Electronics for small cameras](#small-cameras-electronics)
+    - [Electronics for hybrid cameras](#hybrid-cameras-electronics)
 - [Engine Electronics](#engine-electronics)
 - [Lighting Electronics](#lighting-electronics)
 
@@ -96,7 +98,7 @@ TODO 3d model
 | Universal L Bracket | 20€ | 3 | | <img src="https://images-na.ssl-images-amazon.com/images/I/512c9vhi3IL._AC_SL1200_.jpg" alt="Rod Clamp" height="150px"> |
 | Rotatable ARRI Rosette Clamp | 30€ | 2 | | <img src="https://ae01.alicdn.com/kf/HTB1cxAbLVXXXXXWXpXXq6xXFXXXU/Lanparte-Rotatable-Arri-Rosette-Dual-Rod-Clamp-New-for-15mm-Rod-Tubes-DSLR-Camera-Rig.jpg_q50.jpg" alt="Rod Clamp" height="150px"> |
 
-# Camera Electronics
+## Small Cameras Electronics
 
 <p align="center">
 <img src="img/3d/camera-1.png" alt="Arm" width="350px">
@@ -107,6 +109,10 @@ TODO 3d model
 | [USB Camera](https://www.e-consystems.com/multi-frame-buffer-camera.asp) | 300€ | 3 | [ECon System - FSCAM_CU135](https://www.e-consystems.com/multi-frame-buffer-camera.asp) | <img src="https://www.e-consystems.com/images/FrameSafe/FSCAM_CU135/13mp_customlens_usb3_storagecamera_zoom.jpg" alt="Tube" height="150px"> |
 | [USB HUB](https://www.amazon.fr/dp/B06Y1WX3CK/ref=pe_3044141_185740131_TE_item) | 34€ | 1 |  | <img src="https://images-na.ssl-images-amazon.com/images/I/5151eemj5%2BL._AC_SL1001_.jpg" alt="Tube" height="150px"> |
 | [USB Extension cable (3m)](https://www.amazon.fr/AmazonBasics-Rallonge-C%C3%A2ble-m%C3%A2le-femelle/dp/B00NH12O5I/ref=sr_1_3?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91) | 9€ | 3 |  | <img src="https://images-na.ssl-images-amazon.com/images/I/71oCjpOqTSL._AC_SL1498_.jpg" alt="Tube" height="150px"> |
+
+## Hybrid Cameras Electronics
+
+TODO
 
 # Engine Electronics
 
