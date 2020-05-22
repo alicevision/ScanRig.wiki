@@ -18,6 +18,7 @@
   - [Hybrid Cameras Electronics](#hybrid-cameras-electronics)
 - [Engine Electronics](#engine-electronics)
 - [Lighting Electronics](#lighting-electronics)
+- [Others](#others)
 
 # Stand
 
@@ -140,6 +141,18 @@ TODO
 | [Adhésif thermoconducteur](https://www.lumitronix.com/fr_fr/adhesif-thermoconducteur-pour-maxline-35-70-16-5x280-nitto-tr5320f-34244.html) | 2,22 € | 1 | - | <img src="img/supplies/lights/AdhesifThermoconducteur.jpg" alt="Adhésif thermoconducteur" width="150px">|
 | [Nichia COB-LED](https://www.lumitronix.com/fr_fr/nichia-nfcwj108b-v1-cob-led-4210lm-5000k-cri-90-65076-01.html) | 8,12 € | 6 | 4210lm, 5000K, CRI 90 | <img src="img/supplies/lights/NichiaCOB.jpg" alt="Nichia COB-LED" width="150px">|
 | [Élément de raccordement pour Nichia COB-B](https://www.lumitronix.com/fr_fr/bender-wirth-element-de-raccordement-pour-nichia-cob-b-family-24x19mm-084-096-108-120-130-60808.html)| 4,99 € | 6 | - | <img src="img/supplies/lights/raccordementNichiaCOB.jpg" alt="Élément de raccordement pour Nichia COB-B" width="150px">|
-| TODO | | | | |
-| | | | | |
+| [ aluminium box](https://www.amazon.fr/gp/product/B0144IJFYK/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1) |  18,99 € / 10  | 1 | - | <img src="img/supplies/lights/aluBox.jpg" alt="" width="150px"> |
+| [DC-DC converter module](https://www.amazon.fr/gp/product/B072MQYJ93/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1) |  10,99 € / 6  | 1 |  3-40V to 1.5-35V / 3A | <img src="img/supplies/lights/dcDcConverterModule.jpg" alt="" width="150px"> |
+| [Aluminium Heatsink](https://www.amazon.fr/gp/product/B07KXSK13F/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) |  9,99 € / 4  | 1 | - | <img src="img/supplies/lights/aluminiumHeatsink.jpg" alt="" width="150px"> |
+| [LED power supply unit (MeanWell, LPV-60-36)](https://www.amazon.fr/gp/product/B00MWQF3O8/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) |  22,40 €  | 3 | LED 60W 36V 1,67A  | <img src="img/supplies/lights/LedPowerSupplyUnitMeanWell.jpg" alt="" width="150px"> |
+| [Adhesive Tape](https://www.amazon.fr/gp/product/B075M89L48/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&th=1) | - | 1 | - | <img src="img/supplies/lights/adhesiveTape.jpg" alt="" width="150px"> |
 
+
+# Others 
+
+| Name | Price | Quantity | Datasheet | Illustration |
+| :---: | :---: | :---: | :---: | :---: |
+| [DC Connecteur Plug](https://www.amazon.fr/gp/product/B07MF69TMX/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1) | 12,90 € / 6 | 2 | - | <img src="img/supplies/others/DCConnecteurPlug.jpg" alt="DC Connecteur Plug" width="150px"> |
+| [M2 screws](https://www.amazon.fr/gp/product/B075SDTQYH/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1) | 14,69 €  | 1 | - | <img src="img/supplies/others/M2screwsBox.jpg" alt="DC Connecteur Plug" width="150px"> |
+| [ wire ](https://www.amazon.fr/gp/product/B00O7I16OU/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1) |  12,42€  | 1 | - | <img src="img/supplies/others/wire.jpg" alt="wire" width="150px"> |
+| [ M2 nuts ](https://www.amazon.fr/gp/product/B07WST8V6P/ref=ppx_yo_dt_b_asin_title_o09_s01?ie=UTF8&psc=1) |  8,99€  | 1 | - | <img src="img/supplies/others/M2nuts.jpg" alt="" width="150px"> |
