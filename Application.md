@@ -201,7 +201,7 @@ Here is a simplified class diagram representing our application.
 
 This version does not show the other classes more relative to the QML implementation.
 
-To represent the 'camera' part, we used dashed lines because this is not really how it works. The CaptureDeviceList should be composed with OpencvCamera objects or USBCam (C++) instances but those two classes do not really implement the IUcvCamera. We decided to draw the diagram like this to make it easier to understand. We tried to provide to OpencvCamera and USBCam the same methods (mostly) and those methods are described inside of the IUvcCamera class.
+To represent the 'camera' part, we used dashed lines because this is not really how it works. The CaptureDeviceList should be composed with OpencvCamera objects or USBCam (C++) instances but those two classes do not really implement the IUvcCamera. We decided to draw the diagram like this to make it easier to understand. We tried to provide to OpencvCamera and USBCam the same methods (mostly) and those methods are described inside of the IUvcCamera class.
 
 ### To Improve
 
