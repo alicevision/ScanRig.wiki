@@ -1,0 +1,36 @@
+@startuml Simplified_Class_Diagram
+
+Acquisition *-- AcquisitionState
+Acquisition *-- CaptureDeviceList
+Acquisition *-- SerialReader
+Acquisition o-- SaveWatcher
+
+App *-- Backend
+App *-- StreamingApi
+
+Backend *-- Acquisition
+Backend *-- CaptureDevicePreview
+
+CaptureDevicePreview *-- CaptureDeviceList
+CaptureDevicePreview *-- ImageProvider
+CaptureDevicePreview --> Acquisition : has reference to
+
+CaptureDeviceList *.. IUvcCamera
+
+IUvcCamera <|.. OpencvCamera
+IUvcCamera <|.. usbcam
+
+ImageProvider *-- CaptureDeviceList
+
+enum AcquisitionState {
+    ON
+    OFF
+    OVER
+}
+
+enum StreamingApi {
+    USBCAM
+    OPENCV
+}
+
+@enduml

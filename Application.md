@@ -17,7 +17,7 @@
   - [Start Acquisition](#start-acquisition)
 - [Development and source code](#development-and-source-code)
   - [File Structure](#file-structure)
-  - [Diagram](#diagram)
+  - [Class Diagram](#class-diagram)
   - [To Improve](#to-improve)
 
 ## Dependencies Installation
@@ -37,7 +37,7 @@ Then, you will need some python packages. You can install them globally or in a 
 pip install numpy opencv-python PySide2 serial
 ```
 
-If you want to use USBCAM API (highly recommended), go inside the folder ScanRig/usbcam and type:
+If you want to use our USBCam API (highly recommended), go inside the folder ScanRig/usbcam and type:
 
 ```bash
 pip install .
@@ -58,7 +58,8 @@ If you are using a virtual environment, **make sure to activate it** before doin
 In a shell opened inside the root folder, type:
 
 ```bash
-python3.6 src/main.py [--api]
+cd src
+python3.6 main.py [--api]
 ```
 
 The option [--api] can take two different values: **usbcam** or **opencv**. By default, the value is **usbcam**. If you do not specify the API without having installed usbcam, you will get an error.
@@ -192,9 +193,15 @@ When you are ready (you added all the wanted cameras to the acquisition devices,
 └──
 ```
 
-### Diagram
+### Class Diagram
 
-TODO
+Here is a simplified class diagram representing our application.
+
+![](img/app/uml/diagrams/Simplified_Class_Diagram.png)
+
+This version does not show the other classes more relative to the QML implementation.
+
+To represent the 'camera' part, we used dashed lines because this is not really how it works. The CaptureDeviceList should be composed with OpencvCamera objects or USBCam (C++) instances but those two classes do not really implement the IUcvCamera. We decided to draw the diagram like this to make it easier to understand. We tried to provide to OpencvCamera and USBCam the same methods (mostly) and those methods are described inside of the IUvcCamera class.
 
 ### To Improve
 
