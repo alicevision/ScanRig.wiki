@@ -1,5 +1,5 @@
 
-> 📝 This document shows the **full list of supplies** needed to construct our Rig. It is not set in stone and if you find better equipment, feel free to use it and open an issue to make this list evolve.
+> 📝 This document shows the **full list of supplies** needed to construct our Rig. It is not set in stone and if you find better equipment, feel free to use it and open an issue to make this list evolve. You can access the CAD model online [here](https://a360.co/2V5fdnj)
 
 <p align="center">
 <img src="img/3d/full-rig.png" alt="Lighting stand" width="600px">
